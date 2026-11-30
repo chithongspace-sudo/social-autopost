@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Autopost</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>Social Autopost</h1>
+  <p class="meta">A personal desktop tool for scheduling and publishing content to the operator's own social media accounts.</p>
+  <nav><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav>
+  <section>
+    <h2>What it does</h2>
+    <p>Social Autopost runs on the owner's Windows computer. The owner writes a content calendar (date and time, platforms, title, description, hashtags and a video or image file). At the scheduled time the tool publishes the content through each platform's official API:</p>
+    <ul>
+      <li><strong>TikTok</strong> – Content Posting API (Direct Post, or upload to the creator's inbox as a draft).</li>
+      <li><strong>YouTube</strong> – YouTube Data API v3 (video and Shorts upload).</li>
+      <li><strong>Facebook Pages</strong> – Graph API (posts, photos, videos).</li>
+      <li><strong>Instagram</strong> – Instagram Graph API content publishing (Reels, photos).</li>
+    </ul>
+    <h2>How TikTok is used</h2>
+    <ol>
+      <li>The owner signs in with TikTok (Login Kit) and authorizes the app with the <code>user.info.basic</code>, <code>video.publish</code> and <code>video.upload</code> scopes.</li>
+      <li>The app reads the creator's display name and the privacy options allowed for the account (creator_info).</li>
+      <li>At the scheduled time the app uploads the owner's video with its caption and hashtags, using the privacy level the owner selected.</li>
+    </ol>
+    <p>The app is used only with accounts owned or managed by the operator. It has no server; all data stays on the owner's computer.</p>
+  </section>
+  <footer>Social Autopost · Vietnam · Updated 30 November 2026</footer>
+</div>
+</body>
+</html>
